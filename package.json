@@ -1,0 +1,9 @@
+{
+  "name": "lost-and-found-poster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "失物招领 AI 识别海报生成器",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
